@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h2>🌤 Weather App</h2>
+
+    <form action="/weather" method="post" class="form">
+        <input type="text" name="city" placeholder="Enter the city name" required>
+        <button type="submit">Check Weather</button>
+    </form>
+</div>
+
+</body>
+</html>

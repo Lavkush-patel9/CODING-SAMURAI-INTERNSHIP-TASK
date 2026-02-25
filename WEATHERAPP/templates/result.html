@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h2>Weather Report for {{ weather.city }}</h2>
+
+    <div class="grid">
+        <div><strong>Date & Time:</strong><br> {{ weather.datetime }}</div>
+        <div><strong>Country:</strong><br> {{ weather.country }}</div>
+        <div><strong>Temperature:</strong><br> {{ weather.temp }}°C</div>
+        <div><strong>Feels Like:</strong><br> {{ weather.feels_like }}°C</div>
+        <div><strong>Humidity:</strong><br> {{ weather.humidity }}%</div>
+        <div><strong>Pressure:</strong><br> {{ weather.pressure }} hPa</div>
+        <div><strong>Wind Speed:</strong><br> {{ weather.wind_speed }} m/s</div>
+        <div><strong>Description:</strong><br> {{ weather.description }}</div>
+        <div><strong>Sunrise:</strong><br> {{ weather.sunrise }}</div>
+        <div><strong>Sunset:</strong><br> {{ weather.sunset }}</div>
+    </div>
+
+    <a href="/" class="btn">Search Again</a>
+</div>
+
+</body>
+</html>
